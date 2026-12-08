@@ -1,0 +1,43 @@
+Goat Shop – SEO Meta Tags
+
+Website: https://nishanthsekar20-cmd.github.io/Goat-/
+
+File: index.html
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Goat Shop | Live Goat Sales & Quality Goats</title>
+
+    <meta name="description" content="Welcome to Goat Shop! Explore quality live goats, healthy livestock and trusted goat sales at affordable prices.">
+
+    <meta name="keywords" content="Goat Shop, Live Goat Sales, Buy Goats, Quality Goats, Healthy Goats, Goat Farming, Livestock Sales">
+
+    <meta name="author" content="Goat Shop">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://nishanthsekar20-cmd.github.io/Goat-/">
+
+    <!-- Facebook and LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Goat Shop | Live Goat Sales">
+    <meta property="og:description" content="Discover quality live goats for your farming needs. Visit Goat Shop today!">
+    <meta property="og:url" content="https://nishanthsekar20-cmd.github.io/Goat-/">
+    <meta property="og:site_name" content="Goat Shop">
+
+    <!-- Twitter and X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Goat Shop | Live Goat Sales">
+    <meta name="twitter:description" content="Healthy goats, quality livestock and trusted goat sales. Explore Goat Shop today!">
+
+</head>
+
+How to use:
+
+1. Open your GitHub repository.
+2. Open "index.html".
+3. Find the existing "<head>" section.
+4. Add or replace the relevant SEO tags.
+5. Save and commit your changes.
